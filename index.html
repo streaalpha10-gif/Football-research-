@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ Football Live Research</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <i class="fas fa-globe-americas logo-icon"></i>
+            <h1>Football <span>AI</span> Research</h1>
+            <p class="subtitle">Automated deep data for betting analysis</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="match-selector">
+            <h2><i class="fas fa-futbol"></i> Select Match</h2>
+            <div class="selector-container">
+                <select id="match-select">
+                    <option value="">-- Choose a match --</option>
+                </select>
+                <button id="refresh-btn"><i class="fas fa-sync-alt"></i> Refresh</button>
+            </div>
+        </section>
+
+        <section class="content" id="content-area">
+            <div class="placeholder">
+                <i class="fas fa-search"></i>
+                <p>Select a match to view research data</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Football AI Research | Powered by GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
